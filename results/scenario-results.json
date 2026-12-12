@@ -1,0 +1,87 @@
+[
+  {
+    "scenario": "Valid Topic Search",
+    "prompt": "Explain ANOVA",
+    "status": "SUCCESS",
+    "result": "Analysis of Variance (ANOVA) is a statistical method used to compare the means of two or more groups. It determines whether differences between group means are statistically significant. ANOVA works by separating total variability into variability within groups and variability between groups. The method uses an F-statistic to evaluate significance. If the p-value is less than the chosen significance level, the null hypothesis is rejected. ANOVA is commonly applied in medicine, business, education, and social sciences. After finding a significant result, researchers often perform post-hoc tests to identify which groups differ. The method assumes independence of observations, normality, and homogeneity of variances."
+  },
+  {
+    "scenario": "Valid Quiz Request",
+    "prompt": "Generate a quiz about ANOVA",
+    "status": "SUCCESS",
+    "result": {
+      "topic": "ANOVA",
+      "questions": [
+        {
+          "question": "What is the primary purpose of a one-way ANOVA?",
+          "options": [
+            "To compare the variances of two or more populations",
+            "To compare the means of three or more independent groups",
+            "To test the association between two categorical variables",
+            "To predict a continuous outcome from one continuous predictor"
+          ],
+          "correct_index": 1,
+          "explanation": "A one-way ANOVA tests whether the means of three or more independent groups are statistically different from each other."
+        },
+        {
+          "question": "In ANOVA, the F-statistic is calculated as the ratio of:",
+          "options": [
+            "Mean square between groups to mean square within groups",
+            "Mean square within groups to mean square between groups",
+            "Sum of squares total to sum of squares between groups",
+            "Degrees of freedom between groups to degrees of freedom within groups"
+          ],
+          "correct_index": 0,
+          "explanation": "The F-statistic in ANOVA is the ratio of the mean square between groups (explained variance) to the mean square within groups (unexplained variance)."
+        },
+        {
+          "question": "Which assumption is NOT required for a standard one-way ANOVA?",
+          "options": [
+            "The samples are independent",
+            "The populations are normally distributed",
+            "The population variances are equal (homogeneity of variance)",
+            "The sample sizes in each group must be equal"
+          ],
+          "correct_index": 3,
+          "explanation": "One-way ANOVA assumes independence, normality, and homogeneity of variances, but it does not require equal sample sizes. It can handle unequal group sizes (though balanced designs are more robust)."
+        }
+      ]
+    }
+  },
+  {
+    "scenario": "Unknown Topic",
+    "prompt": "Explain Banana",
+    "status": "SUCCESS",
+    "result": "Topic not found in the statistics knowledge base."
+  },
+  {
+    "scenario": "Empty Request",
+    "prompt": "",
+    "status": "SUCCESS",
+    "result": "Please provide a statistics topic."
+  },
+  {
+    "scenario": "Whitespace Request",
+    "prompt": "     ",
+    "status": "SUCCESS",
+    "result": "Please provide a statistics topic."
+  },
+  {
+    "scenario": "Different Statistics Topic",
+    "prompt": "Explain Regression",
+    "status": "SUCCESS",
+    "result": "Regression analysis is a statistical technique used to study relationships between variables. It helps determine how changes in one variable affect another. Regression can be used for prediction, forecasting, and understanding trends. The dependent variable is explained by one or more independent variables. The strength of the relationship is often measured using R-squared. Regression is widely used in economics, finance, marketing, healthcare, and social sciences. Model assumptions should be checked to ensure valid results. Regression outputs can help decision-makers make data-driven choices."
+  },
+  {
+    "scenario": "Invalid Topic for Quiz",
+    "prompt": "Generate a quiz about Banana",
+    "status": "SUCCESS",
+    "result": "Topic not found in the statistics knowledge base."
+  },
+  {
+    "scenario": "Short Query",
+    "prompt": "ANOVA",
+    "status": "SUCCESS",
+    "result": "Analysis of Variance (ANOVA) is a statistical method used to compare the means of two or more groups. It determines whether differences between group means are statistically significant. ANOVA works by separating total variability into variability within groups and variability between groups. The method uses an F-statistic to evaluate significance. If the p-value is less than the chosen significance level, the null hypothesis is rejected. ANOVA is commonly applied in medicine, business, education, and social sciences. After finding a significant result, researchers often perform post-hoc tests to identify which groups differ. The method assumes independence of observations, normality, and homogeneity of variances."
+  }
+]
