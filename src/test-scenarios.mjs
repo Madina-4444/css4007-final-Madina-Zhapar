@@ -41,6 +41,16 @@ const scenarios = [
   {
     name: "Short Query",
     prompt: "ANOVA"
+  },
+
+  {
+    name: "P-value Topic Search",
+    prompt: "Explain P-value"
+  },
+
+  {
+    name: "Regression Quiz Request",
+    prompt: "Generate a quiz about Regression"
   }
 
 ];

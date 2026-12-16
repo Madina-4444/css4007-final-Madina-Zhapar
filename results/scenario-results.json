@@ -13,37 +13,37 @@
       "topic": "ANOVA",
       "questions": [
         {
-          "question": "What is the primary purpose of a one-way ANOVA?",
+          "question": "In a one-way ANOVA, what does the F-statistic essentially compare?",
           "options": [
-            "To compare the variances of two or more populations",
-            "To compare the means of three or more independent groups",
-            "To test the association between two categorical variables",
-            "To predict a continuous outcome from one continuous predictor"
-          ],
-          "correct_index": 1,
-          "explanation": "A one-way ANOVA tests whether the means of three or more independent groups are statistically different from each other."
-        },
-        {
-          "question": "In ANOVA, the F-statistic is calculated as the ratio of:",
-          "options": [
-            "Mean square between groups to mean square within groups",
-            "Mean square within groups to mean square between groups",
-            "Sum of squares total to sum of squares between groups",
-            "Degrees of freedom between groups to degrees of freedom within groups"
+            "The variance within groups to the variance between groups",
+            "The mean of each group to the overall mean",
+            "The total variance to the residual variance",
+            "The median of each group to the grand median"
           ],
           "correct_index": 0,
-          "explanation": "The F-statistic in ANOVA is the ratio of the mean square between groups (explained variance) to the mean square within groups (unexplained variance)."
+          "explanation": "The F-statistic in one-way ANOVA is the ratio of between-group variance to within-group variance. A larger ratio suggests that group means are more different than expected by random chance."
         },
         {
-          "question": "Which assumption is NOT required for a standard one-way ANOVA?",
+          "question": "When should a post-hoc test (e.g., Tukey's HSD) be performed after an ANOVA?",
           "options": [
-            "The samples are independent",
-            "The populations are normally distributed",
-            "The population variances are equal (homogeneity of variance)",
-            "The sample sizes in each group must be equal"
+            "When the ANOVA F-test is non-significant",
+            "When the ANOVA has more than two groups and the F-test is significant",
+            "When the sample sizes in each group are unequal",
+            "Before checking homogeneity of variances"
           ],
-          "correct_index": 3,
-          "explanation": "One-way ANOVA assumes independence, normality, and homogeneity of variances, but it does not require equal sample sizes. It can handle unequal group sizes (though balanced designs are more robust)."
+          "correct_index": 1,
+          "explanation": "A significant ANOVA only tells you that at least one group mean differs. Post-hoc tests are needed to identify which specific pairs of means differ when there are more than two groups."
+        },
+        {
+          "question": "Which assumption of ANOVA is most directly concerned with the shape of the distribution of the dependent variable within each group?",
+          "options": [
+            "Independence of observations",
+            "Homogeneity of variances",
+            "Normality of residuals",
+            "Sphericity"
+          ],
+          "correct_index": 2,
+          "explanation": "ANOVA assumes that the residuals (or the dependent variable within each group) are approximately normally distributed. This is the normality assumption. Homogeneity of variances concerns equal variability, not shape."
         }
       ]
     }
@@ -83,5 +83,54 @@
     "prompt": "ANOVA",
     "status": "SUCCESS",
     "result": "Analysis of Variance (ANOVA) is a statistical method used to compare the means of two or more groups. It determines whether differences between group means are statistically significant. ANOVA works by separating total variability into variability within groups and variability between groups. The method uses an F-statistic to evaluate significance. If the p-value is less than the chosen significance level, the null hypothesis is rejected. ANOVA is commonly applied in medicine, business, education, and social sciences. After finding a significant result, researchers often perform post-hoc tests to identify which groups differ. The method assumes independence of observations, normality, and homogeneity of variances."
+  },
+  {
+    "scenario": "P-value Topic Search",
+    "prompt": "Explain P-value",
+    "status": "SUCCESS",
+    "result": "The p-value is a measure used in hypothesis testing. It represents the probability of obtaining results at least as extreme as the observed data if the null hypothesis is true. Small p-values provide evidence against the null hypothesis. Researchers commonly use significance levels such as 0.05 or 0.01. A p-value below the chosen threshold usually suggests statistical significance. However, statistical significance does not necessarily imply practical importance. The p-value should always be interpreted within the context of the study. It is one of the most widely used concepts in inferential statistics."
+  },
+  {
+    "scenario": "Regression Quiz Request",
+    "prompt": "Generate a quiz about Regression",
+    "status": "SUCCESS",
+    "result": {
+      "topic": "Regression",
+      "questions": [
+        {
+          "question": "In a simple linear regression model y = β0 + β1*x + ε, what does the slope β1 represent?",
+          "options": [
+            "The expected change in y for a one-unit change in x, holding all else constant",
+            "The total variation in y explained by x",
+            "The correlation between x and y divided by the standard deviation of x",
+            "The intercept of the regression line when x equals zero"
+          ],
+          "correct_index": 0,
+          "explanation": "The slope (β1) estimates the average change in the dependent variable y for each one-unit increase in the independent variable x, assuming the model is correctly specified."
+        },
+        {
+          "question": "What does an R-squared value of 0.85 in a regression model indicate?",
+          "options": [
+            "85% of the independent variable is caused by the dependent variable",
+            "The model is overfitting because R-squared is too high",
+            "85% of the variation in the dependent variable is explained by the independent variables",
+            "The correlation coefficient is 0.85"
+          ],
+          "correct_index": 2,
+          "explanation": "R-squared measures the proportion of the total variability in the dependent variable that is explained by the regression model. A value of 0.85 means 85% of the variation is explained."
+        },
+        {
+          "question": "Which of the following is NOT a standard assumption of linear regression?",
+          "options": [
+            "Linearity between the independent and dependent variables",
+            "Homoscedasticity (constant variance of residuals)",
+            "Independence of residuals",
+            "The independent variables must be normally distributed"
+          ],
+          "correct_index": 3,
+          "explanation": "Linear regression does not require the independent variables to be normally distributed; it assumes that the residuals (errors) are normally distributed, and the relationship is linear, with homoscedasticity and independent errors."
+        }
+      ]
+    }
   }
 ]
